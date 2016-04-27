@@ -25,3 +25,5 @@ Closing/shutting down/quitting OptiKey can be performed by selecting the QUIT ke
 1. Right click on OptiKey's icon in the taskbar and then left click on 'Close Window':
 
 ![Closing OptiKey using the mouse](https://github.com/JuliusSweetland/OptiKey/blob/gh-pages/images/Closing_OptiKey_Using_The_Mouse.png)
+
+2. Alternatively right click on OptiKey itself and you'll see a context menu which will allow you to quit.
