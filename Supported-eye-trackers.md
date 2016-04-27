@@ -26,7 +26,7 @@ OptiKey supports the following eye trackers...
 
 OptiKey is designed to be used with an eye tracker, but you do not need one. 
 
-If you have an eye tracker which isn't yet fully supported, you may be able to use mouse emulation to control OptiKey ([see this page](Using-mouse-emulation.md)).
+If you have an eye tracker which isn't yet fully supported, you may be able to use mouse emulation to control OptiKey ([see this page](https://github.com/JuliusSweetland/OptiKey/wiki/Using-mouse-emulation)).
 
 You can also control OptiKey with a standard mouse, or webcam ([see this page](https://github.com/JuliusSweetland/OptiKey/wiki/Using-webcams)) if you want to try it out.
 
