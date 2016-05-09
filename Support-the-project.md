@@ -24,5 +24,6 @@ I would like to say a big thank you to my patrons:
 * Volluta
 * William Johnson
 * Bill Sumner
+* Jason Adams
 * Emanuele
 * Wolfgang Engel
